@@ -1,0 +1,1 @@
+This file only shows up with ls -a (dotfiles are hidden by default).

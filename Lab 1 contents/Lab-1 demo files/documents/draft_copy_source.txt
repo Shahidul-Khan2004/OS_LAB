@@ -1,0 +1,2 @@
+This file exists so you can practice cp, mv, and rm without touching
+anything important. Copy it, rename it, move it into sandbox/, delete it.

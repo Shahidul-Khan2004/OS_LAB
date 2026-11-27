@@ -1,0 +1,14 @@
+2026-07-12 08:01:03 INFO  Service started successfully
+2026-07-12 08:03:11 INFO  Connected to database on port 5432
+2026-07-12 08:15:44 WARNING Disk usage at 78%
+2026-07-12 08:20:02 ERROR Failed to connect to cache server
+2026-07-12 08:20:05 INFO  Retrying cache connection
+2026-07-12 08:20:08 INFO  Cache connection restored
+2026-07-12 09:02:17 WARNING Response time exceeded 500ms
+2026-07-12 09:14:39 ERROR Null pointer in request handler
+2026-07-12 09:14:40 ERROR Request failed with status 500
+2026-07-12 09:30:00 INFO  Scheduled backup completed
+2026-07-12 10:05:12 WARNING Memory usage at 85%
+2026-07-12 10:22:56 INFO  New user registered: user_2291
+2026-07-12 10:45:03 ERROR Timeout while calling payment API
+2026-07-12 11:00:00 INFO  Daily report generated

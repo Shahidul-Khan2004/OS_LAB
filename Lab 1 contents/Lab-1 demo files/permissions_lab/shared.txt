@@ -1,0 +1,1 @@
+Anyone can read and write this file (deliberately wide open, chmod 777).

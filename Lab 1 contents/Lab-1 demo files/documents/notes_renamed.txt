@@ -1,0 +1,5 @@
+Quick notes
+-----------
+- Remember to back up the database before Friday.
+- Ask Nahin about the new lab rubric.
+- Meeting at 10am moved to 2pm.

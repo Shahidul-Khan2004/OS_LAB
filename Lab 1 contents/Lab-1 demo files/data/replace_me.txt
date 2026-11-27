@@ -1,0 +1,12 @@
+The foo service must restart before the foo cache clears.
+Configuration key foo_timeout is 
+
+deprecated; use timeout_seconds instead.
+greap
+banana
+greap
+
+
+cherry
+banana
+greap
